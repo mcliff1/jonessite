@@ -46,7 +46,7 @@
     "coverage-badges-cli": "^2.2.0",
     "jsdom": "^31.2.0",
     "postcss": "^8.5.34",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitest": "^5.1.1"
   }
 }
